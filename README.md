@@ -35,6 +35,17 @@ Read Safari bookmarks, Reading List entries, and history from the command line.
 
 ## Install
 
+### Homebrew
+
+Install with Homebrew from the [electerious tap](https://github.com/electerious/homebrew-tap):
+
+```bash
+brew tap electerious/tap
+brew install safari
+```
+
+### From source
+
 Clone the repository:
 
 ```bash
