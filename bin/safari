@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-VERSION="0.1.0"
+VERSION="1.1.1"
 
 # Resolve symlinks to find the project files when the CLI is installed via symlink.
 SOURCE="${BASH_SOURCE[0]}"

@@ -346,5 +346,5 @@ SQL
 
   run "${CLI}" --version
   [ "${status}" -eq 0 ]
-  [[ "${output}" == "safari 0.1.0" ]]
+  [[ "${output}" == "safari 1.1.1" ]]
 }
